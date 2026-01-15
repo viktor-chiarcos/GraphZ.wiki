@@ -1,3 +1,5 @@
+<b>Wiki</b>
+
 # GraphZ auf dem Raspberry Pi 5 verwenden 
 GraphZ ist kein Programm für Linux, kann aber mit Wine emuliert werden.
 
